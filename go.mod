@@ -17,8 +17,8 @@ require (
 	github.com/magefile/mage v1.17.2
 	github.com/stretchr/testify v1.12.1
 	github.com/wI2L/jsondiff v0.7.2
-	golang.org/x/crypto v0.59.0
-	golang.org/x/net v0.63.0
+	golang.org/x/crypto v0.60.0
+	golang.org/x/net v0.64.0
 	golang.org/x/sync v0.25.0
 )
 
